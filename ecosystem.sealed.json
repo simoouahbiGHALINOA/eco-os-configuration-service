@@ -1,0 +1,8 @@
+{
+  "algorithm": "aes-256-gcm",
+  "repository": "eco-os-configuration-service",
+  "iv": "ZQDOnkkXqDJAGhdy",
+  "authTag": "ZqRS6BibwsV3jMrcrUyYhA",
+  "ciphertext": "Ld1IAkcc63r9xoZW6jJ5gamgtiHZiDW28pwkLXZ2da-fS5QLGf63a8e2Wmm-3mqaOT-Qmh9byxzCAs7GUB7D-e2S0w_VITgE2I3wUpQ4L-tXdgpDPRkxxbTIEY4A61PEy8gYUNtAu21Q-Gf0120wyb0D5Ig0cLaPRN0QLCf3F2EU_eZwH7VZyAkL51ryBYlVuhTxQxuvB7SZOHneu9Ep6NJdLWsaU8YqDK_OVkNFPc-dji3GbNBtgMjn16KCoRbQbhWEX4gVhNq42I5IVoBN-uxdfPVDGI5-Myg_H1jC1zIkktdxTZWZ5w4Dlf20U6IQKSEdFR9gzzYyM5cyWB8fNql-vqZPSzFSkiNcwkUgn8lLhEmOiDPATawdf-48xktglZ-CGsZm5kz-cO9MQb0qYJ9fwk_t1gsdkYWP5deprmc6El0hCqxIplP64kRMl1_leD5FmTUGLCnXJs3QMu8M4jVmusINs73kNC-gS2gRZLXnM5-P-FbaJLmjKMnH4zThv5ZzbUEKoNitEsyEVkNy1gOmiQWDxOTNYFFGD2kVqATARe74HYRSqbYe4-zyMReTi2yW6m4aVpDjD5TZZrXkt9lPUfFlJqiHnjZ5s62fbx7yUW-kI-VIdpJIk0o_8brgblFGsBJ4hNZ5cjaQLWY2wsV9a_E7lUo62-Grf4dweawOFcEaTZTJvHQQ0cFedJolRXTH1MkZpymYFaSvYkugp-m4_N52SGd_XxTS8x6rRwg-E3XUENhJbaI6psdKCJXCJMUGvKyt6w9pAA",
+  "encryptedAt": "2026-12-11T10:21:33.334Z"
+}
