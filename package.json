@@ -1,5 +1,5 @@
 {
-  "name": "eco-os-configuration-service",
+  "name": "@eco/os-configuration-service",
   "private": true,
   "version": "1.0.0",
   "license": "MIT",
